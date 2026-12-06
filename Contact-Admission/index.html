@@ -1,1 +1,141 @@
-Contact Admission Form 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grade 9 & 10 Admission Form</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-image: url('bg.jpeg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+h2 {
+  text-align: center;
+  color: #222;
+}
+
+form {
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 520px;
+  width: 100%;
+  margin: 30px auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+label {
+  display: block;
+  margin: 10px 0 6px;
+}
+
+input:not([type="radio"]):not([type="checkbox"]),
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+}
+
+.row > div {
+  flex: 1;
+  min-width: 0;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  width: auto;
+}
+
+button {
+  margin-top: 12px;
+  padding: 10px 14px;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+    background-attachment: scroll;
+  }
+
+  form {
+    margin: 15px auto;
+    padding: 16px;
+  }
+
+  .row {
+    flex-direction: column;
+    gap: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<h2>Contact / Admission Form</h2>
+
+<form action="#" method="get">
+
+<label for="name">Full Name</label>
+<input id="name" name="name" type="text" placeholder="Your name" required>
+
+<div class="row">
+  <div>
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" placeholder="you@example.com" required>
+  </div>
+
+  <div>
+    <label for="phone">Phone</label>
+    <input id="phone" name="phone" type="tel" placeholder="03XX-XXXXXXX">
+  </div>
+</div>
+
+<label for="class">Class Applying For</label>
+<select id="class" name="class" required>
+  <option value="">Select</option>
+  <option>Grade 9</option>
+  <option>Grade 10</option>
+</select>
+
+<label>Shift</label>
+<input type="radio" id="morning" name="shift" value="Morning" checked>
+<label for="morning">Morning</label>
+
+<input type="radio" id="evening" name="shift" value="Evening">
+<label for="evening">Evening</label>
+
+<label>
+  <input type="checkbox" name="agree" required>
+  I confirm that the information is correct
+</label>
+
+<label for="msg">Message</label>
+<textarea id="msg" name="message" rows="4" placeholder="Write a short message"></textarea>
+
+<button type="submit">Submit</button>
+<button type="reset">Reset</button>
+
+</form>
+</body>
+</html>
