@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Employment Form</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-image: url('bg.jpeg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+h2 {
+  text-align: center;
+  color: #222;
+}
+
+form {
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 500px;
+  width: 100%;
+  margin: 30px auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+input:not([type="checkbox"]),
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+}
+
+input[type="checkbox"] {
+  width: auto;
+  margin-right: 8px;
+}
+
+button {
+  margin-top: 12px;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+    background-attachment: scroll;
+  }
+
+  form {
+    margin: 15px auto;
+    padding: 16px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<h2>EMPLOYMENT FORM</h2>
+
+<form>
+
+<label for="username">Username</label>
+<input type="text" id="username" name="username">
+
+<label for="employment">Employment</label>
+<input type="text" id="employment" name="employment">
+
+<label for="web-server">Web Server</label>
+<select id="web-server" name="web-server">
+  <option value="1">Admin</option>
+  <option value="2">Engineer</option>
+  <option value="3">Manager</option>
+  <option value="4">Guest</option>
+</select>
+
+<p><strong>Sign-On</strong></p>
+
+<label>
+  <input type="checkbox" name="signon" value="Mail">
+  Mail
+</label>
+
+<label>
+  <input type="checkbox" name="signon" value="Payroll">
+  Payroll
+</label>
+
+</form>
+
+</body>
+</html>
